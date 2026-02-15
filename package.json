@@ -1,0 +1,36 @@
+{
+  "name": "@madeintr/mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for submitting projects to madeintr.app",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "madeintr-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "madeintr",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "~5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
